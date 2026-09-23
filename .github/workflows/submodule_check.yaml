@@ -16,10 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
 
       - name: Run runtime version check
-        uses: rive-app/github-actions-submodule-check@v8
+        uses: rive-app/github-actions-submodule-check@a266e3ab9f6ed2f1d6cc1769fe6e931485e99cdd # v8
         with:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
           SUBMODULE_MAIN_BRANCH: main
